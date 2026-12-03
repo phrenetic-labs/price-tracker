@@ -618,5 +618,16 @@
       }
     },
     "upcoming": null
+  },
+  {
+    "id": "08c477fc-22fa-45a8-b08b-6c22e9a13bea",
+    "name": "Smoked Salmon",
+    "stores": {
+      "coles": {
+        "productId": "4677558",
+        "url": "https://www.coles.com.au/product/regal-new-zealand-king-salmon-beech-wood-smoked-slices-100g-4677558"
+      }
+    },
+    "upcoming": null
   }
 ]
