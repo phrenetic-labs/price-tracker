@@ -638,5 +638,16 @@
       }
     },
     "upcoming": null
+  },
+  {
+    "id": "cd7d54cc-cb66-48de-b388-342f3362a61c",
+    "name": "American Cheese",
+    "stores": {
+      "coles": {
+        "productId": "1897591",
+        "url": "https://www.coles.com.au/product/american-melt-cheese-extra-thick-burger-slices-224g-1897591"
+      }
+    },
+    "upcoming": null
   }
 ]
